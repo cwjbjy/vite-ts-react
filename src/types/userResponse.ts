@@ -3,7 +3,7 @@
 export interface RowItem {
   key: React.Key;
   admin: null;
-  authority: string;
+  authority: number;
   createTime: string;
   id: number;
   password: string;

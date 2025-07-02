@@ -57,16 +57,17 @@ export default memo(function UserTable({ tableData, onModal, onDelete }: Props) 
         key: 'action',
         render: (_: unknown, record: RowItem) => (
           <>
-            {record.authority === '1' ? (
-              <Button type="text" className="blue" icon={<EditOutlined />} onClick={() => onEdit(record)}>
-                编辑
-              </Button>
-            ) : (
-              <Popconfirm title="确认删除?" onConfirm={() => onDelete(record)} okText="Yes" cancelText="No">
-                <Button type="text" className="red" icon={<DeleteOutlined />}>
-                  删除
+            {record.authority === 1 ? null : (
+              <>
+                <Button type="text" className="blue" icon={<EditOutlined />} onClick={() => onEdit(record)}>
+                  编辑
                 </Button>
-              </Popconfirm>
+                <Popconfirm title="确认删除?" onConfirm={() => onDelete(record)} okText="Yes" cancelText="No">
+                  <Button type="text" className="red" icon={<DeleteOutlined />}>
+                    删除
+                  </Button>
+                </Popconfirm>
+              </>
             )}
           </>
         ),
