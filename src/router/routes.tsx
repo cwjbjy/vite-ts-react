@@ -56,7 +56,7 @@ const routes = [
       },
       {
         path: path.OPENAI,
-        element: <LazyComponent lazyChildren={lazy(() => import('@/pages/openai'))} />,
+        element: <LazyComponent lazyChildren={lazy(() => import('@/pages/ai/deepSeek'))} />,
       },
       {
         path: path.CHARTROOM,
